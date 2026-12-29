@@ -32,3 +32,19 @@ class ConfigurationLine(ModelSQL, ModelView):
     def default_company():
         """ Return default company value, context setted for company field """
         return Transaction().context.get('company')
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.document:
+            parts.append(self.document.rec_name)
+        if self.quality_sequence:
+            parts.append(self.quality_sequence.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('document.rec_name', *clause[1:]),
+            ('quality_sequence.rec_name', *clause[1:]),
+            ]
