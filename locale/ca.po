@@ -724,7 +724,7 @@ msgstr "Plantilla producte - Plantilla de qualitat"
 
 msgctxt "model:quality.test.line,name:"
 msgid "Quality Test Line"
-msgstr "Linia de test de qualitat"
+msgstr "Línia del test de qualitat"
 
 msgctxt "model:res.group,name:group_quality_control"
 msgid "Quality Control"
@@ -893,3 +893,92 @@ msgstr "Plantilles"
 msgctxt "view:quality.test:"
 msgid "Test Time"
 msgstr "Temps test"
+
+msgctxt "field:ir.action.act_window,quality_template_tag:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de qualitat"
+
+msgctxt "field:ir.ui.menu,quality_template_tag:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de qualitat"
+
+msgctxt "model:ir.action.act_window.domain,name:act_quality_test_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_quality_test_domain_confirmed"
+msgid "Confirmed"
+msgstr "Confirmat"
+
+msgctxt "model:ir.action.act_window.domain,name:act_quality_test_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt "model:quality.configuration,string:"
+msgid "Quality Configuration"
+msgstr "Configuració de qualitat"
+
+msgctxt "model:quality.configuration.line,string:"
+msgid "Quality Configuration Line"
+msgstr "Línia de configuració de qualitat"
+
+msgctxt "model:quality.proof,string:"
+msgid "Quality Proof"
+msgstr "Prova de qualitat"
+
+msgctxt "model:quality.proof.method,string:"
+msgid "Quality Proof Method"
+msgstr "Mètode de prova de qualitat"
+
+msgctxt "model:quality.qualitative.template.line,string:"
+msgid "Quality Qualitative Template Line"
+msgstr "Línia qualitativa de la plantilla de qualitat"
+
+msgctxt "model:quality.qualitative.test.line,string:"
+msgid "Quality Qualitative Test Line"
+msgstr "Línia qualitativa del test de qualitat"
+
+msgctxt "model:quality.qualitative.value,string:"
+msgid "Quality Qualitative Value"
+msgstr "Valor qualitatiu"
+
+msgctxt "model:quality.quantitative.template.line,string:"
+msgid "Quality Quantitative Template Line"
+msgstr "Línia quantitativa de la plantilla de qualitat"
+
+msgctxt "model:quality.quantitative.test.line,string:"
+msgid "Quality Quantitative Test Line"
+msgstr "Línia quantitativa del test de qualitat"
+
+msgctxt "model:quality.template,string:"
+msgid "Quality Template"
+msgstr "Plantilla de qualitat"
+
+msgctxt "model:quality.template-quality.template.tag,string:"
+msgid "Quality Template - Quality Template Tag"
+msgstr "Plantilla de qualitat - Etiqueta de plantilla de qualitat"
+
+msgctxt "model:quality.template.line,string:"
+msgid "Quality Template Line"
+msgstr "Línia de plantilla de qualitat"
+
+msgctxt "model:quality.template.tag,string:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de qualitat"
+
+msgctxt "model:quality.test,string:"
+msgid "Quality Test"
+msgstr "Test de qualitat"
+
+msgctxt "model:quality.test-quality.template,string:"
+msgid "Quality Test - Quality Template"
+msgstr "Test de qualitat - Plantilla de qualitat"
+
+msgctxt "model:quality.test.line,string:"
+msgid "Quality Test Line"
+msgstr "Línia del test de qualitat"
+
+msgctxt "view:quality.test:"
+msgid "Information"
+msgstr "Informació"

@@ -702,7 +702,7 @@ msgstr "Plantilla de calidad"
 
 msgctxt "model:quality.template.line,name:"
 msgid "Quality Template Line"
-msgstr "Linea de plantilla de calidad"
+msgstr "Línea de plantilla de calidad"
 
 msgctxt "model:quality.template.tag,name:"
 msgid "Quality Template Tag"
@@ -722,7 +722,7 @@ msgstr "Plantilla producto - Plantilla de calidad"
 
 msgctxt "model:quality.test.line,name:"
 msgid "Quality Test Line"
-msgstr "Linea de test de calidad"
+msgstr "Línea del test de calidad"
 
 msgctxt "model:res.group,name:group_quality_control"
 msgid "Quality Control"
@@ -866,7 +866,7 @@ msgstr "Notas"
 
 msgctxt "view:quality.test.line:"
 msgid "Test Line"
-msgstr "Linea de test"
+msgstr "Línea de test"
 
 msgctxt "view:quality.test.line:"
 msgid "Test Lines"
@@ -891,3 +891,92 @@ msgstr "Plantillas"
 msgctxt "view:quality.test:"
 msgid "Test Time"
 msgstr "Hora del test"
+
+msgctxt "field:ir.action.act_window,quality_template_tag:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de calidad"
+
+msgctxt "field:ir.ui.menu,quality_template_tag:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de calidad"
+
+msgctxt "model:ir.action.act_window.domain,name:act_quality_test_domain_all"
+msgid "All"
+msgstr "Todos"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_quality_test_domain_confirmed"
+msgid "Confirmed"
+msgstr "Confirmado"
+
+msgctxt "model:ir.action.act_window.domain,name:act_quality_test_domain_draft"
+msgid "Draft"
+msgstr "Borrador"
+
+msgctxt "model:quality.configuration,string:"
+msgid "Quality Configuration"
+msgstr "Configuración de calidad"
+
+msgctxt "model:quality.configuration.line,string:"
+msgid "Quality Configuration Line"
+msgstr "Línea de configuración de calidad"
+
+msgctxt "model:quality.proof,string:"
+msgid "Quality Proof"
+msgstr "Prueba de calidad"
+
+msgctxt "model:quality.proof.method,string:"
+msgid "Quality Proof Method"
+msgstr "Método de prueba de calidad"
+
+msgctxt "model:quality.qualitative.template.line,string:"
+msgid "Quality Qualitative Template Line"
+msgstr "Línea cualitativa de la plantilla de calidad"
+
+msgctxt "model:quality.qualitative.test.line,string:"
+msgid "Quality Qualitative Test Line"
+msgstr "Línea cualitativa del test de calidad"
+
+msgctxt "model:quality.qualitative.value,string:"
+msgid "Quality Qualitative Value"
+msgstr "Valor cualitativo"
+
+msgctxt "model:quality.quantitative.template.line,string:"
+msgid "Quality Quantitative Template Line"
+msgstr "Línea cuantitativa de la plantilla de calidad"
+
+msgctxt "model:quality.quantitative.test.line,string:"
+msgid "Quality Quantitative Test Line"
+msgstr "Línea cuantitativa del test de calidad"
+
+msgctxt "model:quality.template,string:"
+msgid "Quality Template"
+msgstr "Plantilla de calidad"
+
+msgctxt "model:quality.template-quality.template.tag,string:"
+msgid "Quality Template - Quality Template Tag"
+msgstr "Plantilla de calidad - Etiqueta de plantilla de calidad"
+
+msgctxt "model:quality.template.line,string:"
+msgid "Quality Template Line"
+msgstr "Línea de plantilla de calidad"
+
+msgctxt "model:quality.template.tag,string:"
+msgid "Quality Template Tag"
+msgstr "Etiqueta de plantilla de calidad"
+
+msgctxt "model:quality.test,string:"
+msgid "Quality Test"
+msgstr "Test de calidad"
+
+msgctxt "model:quality.test-quality.template,string:"
+msgid "Quality Test - Quality Template"
+msgstr "Test de calidad - Plantilla de calidad"
+
+msgctxt "model:quality.test.line,string:"
+msgid "Quality Test Line"
+msgstr "Línea del test de calidad"
+
+msgctxt "view:quality.test:"
+msgid "Information"
+msgstr "Información"
